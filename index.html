@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            direction: rtl;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 25px 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        h1, h2, h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 2px solid #ddd;
+            margin: 20px 0;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .info p, .skills li, .activities li, .languages li, .hobbies li {
+            margin-bottom: 8px;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-right: 20px;
+        }
+
+        .highlight {
+            color: #2a9d8f;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+   
+    <h1>السيرة الذاتية</h1>
+
+    <!-- المعلومات الشخصية -->
+    
+    
+    <div class="section info">
+       
+        <h2 class="highlight">المعلومات الشخصية</h2>
+       
+        <p>الاسم: نسمة محمد عبدالباري</p>
+        <p>تاريخ الميلاد: 5 / 5 / 2005</p>
+        <p>الحالة الاجتماعية: عزباء</p>
+        <p>رقم الهاتف: 772227635</p>
+        <p>البريد الإلكتروني: nesma.abdalbari2005@gmail.com</p>
+        <p>العنوان: الحوبان – القرف</p>
+    </div>
+
+    <hr>
+
+    <!-- الهدف المهني -->
+    <div class="section">
+        <h2 class="highlight">الهدف المهني</h2>
+        <p>طالبة في قسم نظم المعلومات – مستوى ثالث بجامعة الحكمة – الحوبان، أسعى لاكتساب الخبرة العملية من خلال التدريب والعمل، وتطوير مهاراتي الأكاديمية والتقنية لخدمة المؤسسات وتحسين كفاءة العمل باستخدام تكنولوجيا المعلومات.</p>
+    </div>
+
+    <hr>
+
+    <!-- المؤهل العلمي -->
+    <div class="section">
+        <h2 class="highlight">المؤهل العلمي</h2>
+        <p>بكالوريوس نظم معلومات – جامعة الحكمة (الحوبان)</p>
+        <p>المستوى الثالث – متوقع التخرج: 2026</p>
+    </div>
+
+    <hr>
+
+    <!-- المهارات -->
+    <div class="section">
+        <h2 class="highlight">المهارات</h2>
+        <ul class="skills">
+            <li>مهارات الاتصال والتواصل الفعّال.</li>
+            <li>مهارات الخط والكتابة الواضحة والمنظمة.</li>
+            <li>مهارات استخدام الحاسوب (Word – Excel – PowerPoint).</li>
+            <li>القدرة على التعلم الذاتي والعمل بروح الفريق.</li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <!-- الأنشطة والمشاركات -->
+    <div class="section">
+        <h2 class="highlight">الأنشطة والمشاركات</h2>
+        <ul class="activities">
+            <li>المشاركة في الأنشطة الطلابية داخل الجامعة.</li>
+            <li>إنجاز عدة مشاريع جامعية في مجال نظم المعلومات.</li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <!-- اللغات -->
+    <div class="section">
+        <h2 class="highlight">اللغات</h2>
+        <ul class="languages">
+            <li>العربية: اللغة الأم.</li>
+            <li>الإنجليزية: مستوى متوسط.</li>
+        </ul>
+    </div>
+
+    <hr>
+
+    <!-- الهوايات والاهتمامات -->
+    <div class="section">
+        <h2 class="highlight">الهوايات والاهتمامات</h2>
+        <ul class="hobbies">
+            <li>البحث والاطلاع في مجال تكنولوجيا المعلومات.</li>
+            <li>القراءة وتطوير المهارات الذاتية.</li>
+            <li>المشاركة في الأنشطة التطوعية والطلابية.</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    // عند الضغط على العناوين يتغير لونها
+    const highlights = document.querySelectorAll('.highlight');
+    highlights.forEach(title => {
+        title.addEventListener('click', () => {
+            title.style.color = title.style.color === 'orange' ? '#2a9d8f' : 'orange';
+        });
+    });
+</script>
+ 
+</body>
+</html>
